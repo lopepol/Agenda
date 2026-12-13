@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071b29">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Agenda personal de progresión para opositores de Lopepol.">
+<title>LOPEPOL · Agenda</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./assets/icon-180.png">
+<link rel="icon" href="./assets/icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main class="app">
+  <section id="welcome" class="screen welcome" aria-labelledby="welcome-title">
+    <header class="brand">
+      <img class="crest" src="./assets/escudo.png" alt="" width="319" height="339">
+      <img class="wordmark" src="./assets/marca.png" alt="LOPEPOL" width="484" height="92">
+    </header>
+    <h1 class="ruled" id="welcome-title">Selecciona tu oposición</h1>
+    <div class="choices">
+      <button class="choice gc" type="button" data-route="gc">
+        <span class="choice-emblem"><img src="./assets/gc.png" alt=""></span>
+        <span class="choice-copy"><strong>GUARDIA CIVIL</strong><small>Comenzar recorrido</small></span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 4 8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="choice pn" type="button" data-route="pn">
+        <span class="choice-emblem"><img src="./assets/pn.png" alt=""></span>
+        <span class="choice-copy"><strong>POLICÍA<br class="pn-break"> NACIONAL</strong><small>Comenzar recorrido</small></span>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 4 8 8-8 8" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <p class="local-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M10 5h4" stroke="currentColor" stroke-linecap="round"/><circle cx="12" cy="19" r=".8" fill="currentColor"/></svg><span>Tu progreso se guarda en este dispositivo</span></p>
+    <footer class="ruled footer"><span><b>LOPEPOL</b> ACADEMIA</span></footer>
+  </section>
+  <section id="route" class="screen route-screen" hidden aria-labelledby="route-title">
+    <button id="back" class="back" type="button">‹ Cambiar oposición</button>
+    <div class="route-content">
+      <img id="route-emblem" src="./assets/gc.png" alt="">
+      <p class="eyebrow">TU RECORRIDO</p>
+      <h1 id="route-title" tabindex="-1"></h1>
+      <p>Tu camino hacia la plaza empieza aquí.</p>
+      <div class="preview-notice">Versión de prueba · El temario y la progresión se incorporarán en las siguientes pantallas.</div>
+    </div>
+    <footer class="ruled footer"><span><b>LOPEPOL</b> ACADEMIA</span></footer>
+  </section>
+</main>
+<noscript>Activa JavaScript para utilizar la agenda.</noscript>
+</body>
+</html>
